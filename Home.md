@@ -13,4 +13,4 @@ _Java version - 1.8jdk_
 ## Game                                   
 ![](https://raw.githubusercontent.com/CreatorHRS/TetrisTheGame/master/Screenshot%202.png)
 
-Copyright (C) 2019 Mihail Harisov
+**Copyright (C) 2019 Mihail Harisov**
